@@ -1,0 +1,24 @@
+Parameter können in der Datei cfg.json geändert werden.
+
+http://x.x.x.x/edit
+![](https://i.ibb.co/6wDWWY0/1.png)
+
+Übersicht der Parameter:
+|Typ|Name|Beschreibung|
+|---|----|-----------|  
+|char     |cfgApSsid[32]                |SSID of the initial Access Point|
+|char     |cfgApPass[63]                |Password of the initial Access Point|
+|char     |cfgNtpServer[30]             |NTP server e.g. "fritz.box" for local access, if empty: "europe.pool.ntp.org"|
+|uint8_t  |cfgTxEnable;                 | 0: disable TX, 1: enable TX|
+|uint8_t  |cfgTimeOn;                   | Hour to  enable button|
+|uint8_t  |cfgTimeOff;                  | Hour to disable button|
+|uint16_t |cfgBtnDebounce;              | Debounce time for button [ms]|
+|uint8_t  |cfgAcTime;                   | Hour to start the auto-close [h]|
+|uint8_t  |cfgAcDur1;                   | Duration of the auto-close PREWARN phase [s]|
+|uint8_t  |cfgAcDur2;                   | Duration of the auto-close WAIT    phase [s]|
+|uint8_t  |cfgHwVersion;                | Selection of the used HW|
+|uint8_t  |cfgLogMonths;                | Months to be logged|
+|uint8_t  |cfgTrace;                    | 0: disable Trace Feature, 1: enable|
+|uint8_t  |cfgAutoErrorCorr;            | 0: disable AutoErrorCorrection, 1: enable|
+
+Änderungen wirken sich erst **nach einem Reset** aus.
