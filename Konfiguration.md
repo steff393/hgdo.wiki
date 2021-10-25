@@ -1,6 +1,6 @@
 Parameter können in der Datei cfg.json geändert werden.
 
-http://x.x.x.x/edit
+http://x.x.x.x/edit  
 ![](https://i.ibb.co/6wDWWY0/1.png)
 
 Übersicht der Parameter:
@@ -16,7 +16,6 @@ http://x.x.x.x/edit
 |uint8_t  |cfgAcTime;                   | Hour to start the auto-close [h]|
 |uint8_t  |cfgAcDur1;                   | Duration of the auto-close PREWARN phase [s]|
 |uint8_t  |cfgAcDur2;                   | Duration of the auto-close WAIT    phase [s]|
-|uint8_t  |cfgHwVersion;                | Selection of the used HW|
 |uint8_t  |cfgLogMonths;                | Months to be logged|
 |uint8_t  |cfgTrace;                    | 0: disable Trace Feature, 1: enable|
 |uint8_t  |cfgAutoErrorCorr;            | 0: disable AutoErrorCorrection, 1: enable|
