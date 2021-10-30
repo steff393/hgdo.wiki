@@ -2,11 +2,11 @@
 Zwischen dem Pin D3 und GND kann ein Taster angeschlossen werden. Die Steuerung funktioniert genauso wie die "normalen" Taster.  
 Über die Parameter cfgTimeOn und cfgTimeOff kann der Taster zeitgesteuert aktiviert werden.
 
-### Beispiel
+##### Beispiel
     "cfgTimeOn": 11, "cfgTimeOff": 13  
 Der Taster ist nur von 11:00 Uhr bis 13:00 Uhr nutzbar. Außerhalb dieser Zeit wird er ignoriert.
 
-### Default
+##### Default
     "cfgTimeOn": 24, "cfgTimeOff": 0  
 Der Taster ist dauerhaft gesperrt (da Stunde nie > 24 und < 0).
 
@@ -16,11 +16,11 @@ Das Tor kann z.B. abends automatisch geschlossen werden. Aus Sicherheitsgründen
 - Wartezeit
 - vollständiges Schließen
 
-### Beispiel
+##### Beispiel
     "cfgAcTime": 22, "cfgAcDur1": 2, "cfgAcDur2": 30
 Wenn das Tor um 22:00 Uhr nicht geschlossen ist, wird es 2s lang Richtung Tief angesteuert und stoppt dann für 30s. Anschließend wird es vollständig geschlossen.   
 
-### Default
+##### Default
     "cfgAcTime": 24, "cfgAcDur1": 2, "cfgAcDur2": 30  
 Die Funktion ist deaktiviert (da Stunde nie > 24)
 
