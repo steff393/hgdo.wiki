@@ -15,3 +15,14 @@ Der Access Point ist manchmal instabil, speziell mit Android. Aber mit Laptop/iP
 Nach Einrichtung wird empfohlen, den Parameter cfgApPass zu verändern und ein individuelles Passwort (mind. 8 Zeichen) auszuwählen. Andernfalls wäre das System bei WLAN-Ausfall leicht angreifbar.
 
 Die WLAN-Daten können mittels http://x.x.x.x/resetwifi auf Default gesetzt werden.
+
+## Software Update
+Die *.bin-Dateien können mittels https://github.com/marcelstoer/nodemcu-pyflasher über USB oder per OTA geflasht werden.  
+Die html/css/js-Dateien für das Web-Interface können auch nachträglich aus dem 'data'-Verzeichnis hochgeladen werden (über http://x.x.x.x/edit)  
+  
+Löschen (Erase) ist normalerweise nicht nötig.  
+Wenn der ESP8266 vor dem Flashen gelöscht wird, dann werden die WLAN-Zugangsdaten gelöscht und die Konfiguration auf Default-Werte zurückgesetzt!
+
+#### OTA
+Vor einem Over-The-Air-Update muss die Kommunikation mit dem Antrieb gestoppt werden: http://x.x.x.x/stopcom  
+Erst danach kann über http://x.x.x.x/update die neue *.bin-Datei hochgeladen werden.
