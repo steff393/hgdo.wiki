@@ -16,6 +16,11 @@ http://x.x.x.x/edit
 |uint8_t  |cfgAcTime;                   | Hour to start the auto-close [h]|
 |uint8_t  |cfgAcDur1;                   | Duration of the auto-close PREWARN phase [s]|
 |uint8_t  |cfgAcDur2;                   | Duration of the auto-close WAIT    phase [s]|
+|uint8_t  |cfgPdTimeOn;                 | Hour to  enable package drop function|
+|uint8_t  |cfgPdTimeOff;                | Hour to disable package drop function|
+|uint8_t  |cfgPdWaitTime;               | Duration of the package drop  WAIT phase [s]|
+|uint8_t  |cfgPdTimeout;                | Timeout of the package drop function, when venting position is missed [s]|
+|uint16_t |cfgPdWaitError;              | Wait time for error correction before start [ms]|
 |uint8_t  |cfgLogMonths;                | Months to be logged|
 |uint8_t  |cfgTrace;                    | 0: disable Trace Feature, 1: enable|
 |uint8_t  |cfgAutoErrorCorr;            | 0: disable AutoErrorCorrection, 1: enable|
