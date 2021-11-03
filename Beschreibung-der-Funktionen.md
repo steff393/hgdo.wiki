@@ -58,3 +58,24 @@ Die Zahl danach gibt die Funktion an:
 Zuletzt muss ein maximal 10 Zeichen langer Name angeben werden.  
 
 Mit Betätigung der 1. Taste startet ein Timer. Nach 8s kann erneut ein Code eingegeben werden (z.B. nach Vertippen). Die Funktion wird gesperrt wenn zu oft ein falscher Code eingegeben wurde.  
+
+# Bedienung per RFID
+Um die Funktion zu aktivieren muss unter http://x.x.x.x/edit eine Datei namens "rfid.txt" erstellt werden in folgendem Format:  
+
+    1234abcd;Name;  
+    deadbeef;Zwei;  
+    aa55aa55;Drei;  
+
+Der Code des RFID-Tags muss genau 8 Zeichen lang sein. Der Name darf maximal 10 Zeichen lang sein.  
+  
+# Aufzeichnung der letzten Fahrten
+Unter http://x.x.x.x/edit werden die letzten Fahrten aufgezeichnet. Der Dateiname ist Monat.txt, z.B. 11.txt  
+Die Dateien werden nach 3 Monaten gelöscht (cfgLogMonths).  
+
+##### Beispiel
+    03.11.2021, 13:50:44: Tastenfeld: Code 0000
+    03.11.2021, 13:50:45: Tastenfeld: Öffnen
+    03.11.2021, 13:50:59: Unbekannt:  Offen
+    03.11.2021, 13:54:43: Tastenfeld: Schließen
+    03.11.2021, 13:55:04: Unbekannt:  Geschlossen
+    03.11.2021, 14:06:20: Taster:     Öffnen
