@@ -56,6 +56,7 @@ Der Code muss genau 4 Zeichen lang sein und darf nicht mit "D" beginnen ("D" ist
 Die Zahl danach gibt die Funktion an:  
 - 0: Öffnen
 - 1: Paketdienst-Funktion  
+
 Zuletzt muss ein maximal 10 Zeichen langer Name angeben werden.  
 
 Mit Betätigung der 1. Taste startet ein Timer. Nach 8s kann erneut ein Code eingegeben werden (z.B. nach Vertippen). Die Funktion wird gesperrt wenn zu oft ein falscher Code eingegeben wurde.  
