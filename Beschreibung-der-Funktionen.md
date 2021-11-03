@@ -23,7 +23,7 @@ Wenn das Tor um 22:00 Uhr nicht geschlossen ist, wird es 2s lang Richtung Tief a
 ##### Default
     "cfgAcTime": 24, "cfgAcDur1": 2, "cfgAcDur2": 30  
 Die Funktion ist deaktiviert (da Stunde nie > 24)
-
+  
 # Paketdienst-Funktion
 Die Paketdienst-Funktion ist sinnvoll in Kombination mit dem Tastenfeld. Sie ermöglicht, dass bei speziellen Codes (die z.B. bei DHL, etc. hinterlegt sind) das Tor nicht ganz öffnet, sondern nur auf die Lüftungsposition fährt.  
 Der Paketdienst kann dann seine Päckchen in die Garage schieben und das Tor schließt sich nach 15s automatisch wieder.  
@@ -34,3 +34,27 @@ Die Funktion kann zeitabhängig freigegeben werden (s. Bedienung per Taster)
 ##### Default
     "cfgPdTimeOn": 24, "cfgPdTimeOff": 0  
 Die Funktion ist dauerhaft gesperrt (da Stunde nie > 24 und < 0).
+  
+  
+# Bedienung per Tastenfeld
+Ein 4x4-Tastenfeld in Kombination mit einem PCF8574 kann per I2C verbunden werden.  
+
+SDA: Pin D5  
+SCL: Pin D6  
+I2C-Adresse: 0x20 (= alle Jumper am PCF8574 gesteckt)  
+
+<img src="https://i.ibb.co/K2q8grm/KeyPanel.png">  
+  
+Um die Funktion zu aktivieren muss unter http://x.x.x.x/edit eine Datei namens "code.txt" erstellt werden in folgendem Format:  
+
+    0000;0;Name;  
+    9999;0;Zwei;  
+    1234;1;DHLUPS;  
+
+Der Code muss genau 4 Zeichen lang sein und darf nicht mit "D" beginnen ("D" ist reserviert für das Schließen des Tores).
+Die Zahl danach gibt die Funktion an:  
+- 0: Öffnen
+- 1: Paketdienst-Funktion
+Zuletzt muss ein maximal 10 Zeichen langer Name angeben werden.  
+
+Mit Betätigung der 1. Taste startet ein Timer. Nach 8s kann erneut ein Code eingegeben werden (z.B. nach Vertippen). Die Funktion wird gesperrt wenn zu oft ein falscher Code eingegeben wurde.  
