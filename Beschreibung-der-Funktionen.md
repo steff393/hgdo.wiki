@@ -42,7 +42,7 @@ Ein 4x4-Tastenfeld in Kombination mit einem PCF8574 kann per I2C verbunden werde
 SDA: Pin D5  
 SCL: Pin D6  
 I2C-Adresse: 0x20 (= alle Jumper am PCF8574 gesteckt)  
-
+  
 <img src="https://i.ibb.co/K2q8grm/KeyPanel.png">  
   
 Um die Funktion zu aktivieren muss unter http://x.x.x.x/edit eine Datei namens "code.txt" erstellt werden in folgendem Format:  
