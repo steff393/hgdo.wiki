@@ -24,12 +24,13 @@ Wenn das Tor um 22:00 Uhr nicht geschlossen ist, wird es 2s lang Richtung Tief a
     "cfgAcTime": 24, "cfgAcDur1": 2, "cfgAcDur2": 30  
 Die Funktion ist deaktiviert (da Stunde nie > 24)
   
-# Paketdienst-Funktion
+# Paketdienst-Funktion (Beta)
 Die Paketdienst-Funktion ist sinnvoll in Kombination mit dem Tastenfeld. Sie ermöglicht, dass bei speziellen Codes (die z.B. bei DHL, etc. hinterlegt sind) das Tor nicht ganz öffnet, sondern nur auf die Lüftungsposition fährt.  
 Der Paketdienst kann dann seine Päckchen in die Garage schieben und das Tor schließt sich nach 15s automatisch wieder.  
 **Achtung:** Eine Öffnungsweite von mehr als 30cm darf nur eingestellt werden, wenn eine Lichtschranke vorhanden ist.  
 
 Die Funktion kann zeitabhängig freigegeben werden (s. Bedienung per Taster)  
+**Achtung:** Die Funktion ist derzeit noch in Erprobung.
 
 ##### Default
     "cfgPdTimeOn": 24, "cfgPdTimeOff": 0  
