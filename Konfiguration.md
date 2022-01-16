@@ -24,5 +24,6 @@ http://x.x.x.x/edit
 |uint8_t  |cfgLogMonths;                | Months to be logged|
 |uint8_t  |cfgTrace;                    | 0: disable Trace Feature, 1: enable|
 |uint8_t  |cfgAutoErrorCorr;            | 0: disable AutoErrorCorrection, 1: enable|
+|uint8_t  |cfgMasterAddr;               | Master address: 128 (0x80) per default, 144 (0x90) for HAP1-HCP-Adapter|
 
 Änderungen wirken sich erst **nach einem Reset** aus.
